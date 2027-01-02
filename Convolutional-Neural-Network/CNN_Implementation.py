@@ -44,6 +44,7 @@ class InputLayer:
         return f"Input Layer: {self.height}x{self.width}x{self.channels}"
 
 
+# Convolution layer: stores configuration and parameters; the forward pass is not implemented yet.
 class ConvolutionalLayer:
     """Configuration And Parameter Storage For A Convolution Layer"""
 
